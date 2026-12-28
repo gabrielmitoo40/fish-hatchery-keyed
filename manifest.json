@@ -2,9 +2,9 @@
   "format": "fish-hatchery-keyed-public-release-v1",
   "payloadUrl": "https://raw.githubusercontent.com/gabrielmitoo40/fish-hatchery-keyed/main/payload.txt",
   "bundle": {
-    "bytes": 510981,
-    "sha256": "da3268a0c72e8ce16959b0b8a6055d28258bb8b2c912345a5bda126f1d0c0433",
-    "fnv1a32": "ae128a45"
+    "bytes": 511871,
+    "sha256": "6df5456cf9a56c2d747bacb15dc6f69de823ec82bcfd64fb9ea981ea37d507c7",
+    "fnv1a32": "f14a87f2"
   },
   "cipher": {
     "name": "chacha20",
@@ -14,12 +14,12 @@
   },
   "files": {
     "payload.txt": {
-      "bytes": 681309,
-      "sha256": "1cfaf5bc83a23a54ea73e618270387a93007ea20c82317af1aa6071d90ba936e"
+      "bytes": 682497,
+      "sha256": "dd132ee63972b69f6e2b3ba9a71ba4325d25aaf74d84013e785e8941a54c948d"
     },
     "loader.luau": {
       "bytes": 6942,
-      "sha256": "2ead37d7b2774118c35b25d8df69599f8a4893fa1643296781c6fdc4a76247bf"
+      "sha256": "7a1ac0f7e4d1f74dd72cefa772281d47da4e5dee4fd4309e33f75870d52b3406"
     }
   }
 }
