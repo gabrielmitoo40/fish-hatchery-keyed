@@ -3,11 +3,11 @@
 -- (ChaCha20) and runs the keyed Fish Hatchery bundle. The license key gate still
 -- runs inside the bundle against the auth server.
 -- Payload: https://raw.githubusercontent.com/gabrielmitoo40/fish-hatchery-keyed/main/payload.txt
--- Bundle: 481975 bytes, sha256 e1dd0e8bf47562570f1e50b9c4b440a9596412297bb9ada79adf86d5f1417257, fnv1a32 c749afa4
+-- Bundle: 510981 bytes, sha256 da3268a0c72e8ce16959b0b8a6055d28258bb8b2c912345a5bda126f1d0c0433, fnv1a32 ae128a45
 
 local PAYLOAD_URL = "https://raw.githubusercontent.com/gabrielmitoo40/fish-hatchery-keyed/main/payload.txt"
-local EXPECTED_BYTES = 481975
-local EXPECTED_FNV = "c749afa4"
+local EXPECTED_BYTES = 510981
+local EXPECTED_FNV = "ae128a45"
 local KEY = { 247, 130, 81, 221, 242, 31, 152, 125, 0, 20, 92, 169, 195, 229, 2, 7, 39, 135, 104, 142, 128, 192, 7, 205, 165, 24, 169, 111, 155, 250, 100, 255 }
 local NONCE = { 29, 21, 71, 137, 63, 233, 229, 223, 138, 238, 131, 252 }
 
